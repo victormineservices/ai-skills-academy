@@ -204,6 +204,13 @@ button { font: inherit; }
 .contact-arrow { margin-left: auto; color: var(--blue); font-size: 17px; }
 .button-outline .contact-arrow { color: var(--lime); }
 .contact-note { margin: 1px 0 0; color: #dad7ff; font-size: 8px; }
+.social-links { margin-top: 8px; }
+.social-heading { margin: 0 0 7px; color: #d7ceff; font: 700 8px var(--sans); letter-spacing: .1em; }
+.social-links ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin: 0; padding: 0; list-style: none; }
+.social-links a { display: grid; min-height: 48px; align-content: center; gap: 4px; padding: 8px 10px; border: 1px solid #ffffff4d; border-radius: 6px; color: white; text-decoration: none; transition: background .2s ease, border-color .2s ease; }
+.social-links a:hover { border-color: #c9f36a; background: #ffffff12; }
+.social-links small { color: #d1cdfb; font: 700 7px var(--sans); letter-spacing: .08em; }
+.social-links strong { overflow-wrap: anywhere; font: 700 10px var(--display); }
 
 .site-footer { padding: 29px max(calc((100vw - 1120px) / 2), 32px) 15px; background: #0c101b; color: white; }
 .footer-brand .brand-mark { background: #272d40; }
